@@ -10,6 +10,8 @@ namespace MyApp.Api.Controllers
     {
         private readonly IMobileMessageService _service;
 
+
+        // hello
         public MobileController(IMobileMessageService service)
         {
             _service = service;
