@@ -14,7 +14,11 @@ namespace MyApp.Api.Controllers
         {
             _service = service;
         }
-
+        /// <summary>
+        /// Enter your message here and it will be saved to the database. This endpoint is designed for mobile applications to send messages to the server. The message will be processed and stored for later retrieval or analysis.
+        /// </summary>
+        /// <param name="message"></param>
+        /// <returns></returns>
         [HttpPost("send")]
         public async Task<IActionResult> SendMessage([FromBody] string message)
         {
