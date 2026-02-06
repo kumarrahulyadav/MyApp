@@ -14,9 +14,7 @@ namespace MyApp.Api.Controllers
 
             "admin", 
             "user1", 
-            "guest1" ,
-            "guest2" ,
-            "guest3" 
+            "guest"
         };
 
 
