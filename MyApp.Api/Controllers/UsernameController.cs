@@ -9,10 +9,17 @@ namespace MyApp.Api.Controllers
         // Static list to simulate in-memory database
         private static readonly List<string> _usernames = new() 
         { 
+
+            // changes by Rahul
+
             "admin", 
             "user1", 
-            "guest" 
+            "guest1" ,
+            "guest2" ,
+            "guest3" 
         };
+
+
 
         // GET: /Username
         [HttpGet]
